@@ -75,20 +75,6 @@ A Generative AI-powered legal research assistant that uses Retrieval-Augmented G
 
 ---
 
-## 💼 Professional Experience
-
-**Operational Management Staff – Cinezza Multiplex**  
-*2025 (3 months)*
-
-Supported daily multiplex operations, coordinated with team members, assisted visitors, and handled service-related queries during peak hours.
-
-**Admin Staff – Velocity Education Academy**  
-*2023 – 2024*
-
-Managed student records, enquiries, attendance, fee-related documentation, and administrative coordination for 85 students.
-
----
-
 ## 🎯 Currently Interested In
 
 - Building practical Machine Learning and Deep Learning applications.
