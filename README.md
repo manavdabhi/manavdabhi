@@ -7,8 +7,6 @@ I'm a final-year **B.C.A. (Artificial Intelligence & Data Analytics) Honours** s
 I enjoy building practical AI applications, experimenting with LLMs, and developing solutions that solve real-world problems.
 
 - 🎓 **Education:** B.C.A. (AI & Data Analytics) – Honours, Expected 2027
-- 🏫 **College:** Vivekanand College for Advance Computer & Information Science (VNSGU)
-- 💻 **Primary Language:** Python
 - 🤖 **Interests:** Artificial Intelligence, Machine Learning, Deep Learning, Generative AI and Agentic AI
 - 📍 **Location:** Surat, Gujarat, India
 - 📧 **Email:** manavdabhi93@gmail.com
