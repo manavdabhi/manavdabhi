@@ -12,6 +12,7 @@ I enjoy building practical AI applications, experimenting with LLMs, and develop
 - 🤖 **Interests:** Artificial Intelligence, Machine Learning, Deep Learning, Generative AI and Agentic AI
 - 📍 **Location:** Surat, Gujarat, India
 - 📧 **Email:** manavdabhi93@gmail.com
+- 📞 **Mobile:** 6352075885
 
 ---
 
