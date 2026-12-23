@@ -11,8 +11,9 @@ I enjoy building practical AI applications, experimenting with LLMs, and develop
 - 📍 **Location:** Surat, Gujarat, India
 - 📧 **Email:** manavdabhi93@gmail.com
 - 📞 **Mobile:** 6352075885
-
+- LinkedIn: https://www.linkedin.com/in/manav-dabhi-96a988312/
 ---
+
 
 ## 🛠️ Technical Skills
 
