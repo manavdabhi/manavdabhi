@@ -1,96 +1,104 @@
+<div align="center">
+
 # Hi, I'm Manav Dabhi 👋
+### AI / ML Developer · Building useful intelligence into real applications
 
-### AI/ML Developer | Python Developer | Generative AI Enthusiast
+**Computer vision · Generative AI · Local LLMs · Full-stack development**
 
-I'm a final-year **B.C.A. (Artificial Intelligence & Data Analytics) Honours** student with hands-on experience in Python development, Machine Learning, Deep Learning, and Generative AI.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's%20connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/manav-dabhi-96a988312/)
+[![Email](https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:manavdabhi93@gmail.com)
+[![Projects](https://img.shields.io/badge/GitHub-Explore%20my%20work-181717?style=for-the-badge&logo=github)](https://github.com/manavdabhi?tab=repositories)
 
-I enjoy building practical AI applications, experimenting with LLMs, and developing solutions that solve real-world problems.
-
-- 🎓 **Education:** B.C.A. (AI & Data Analytics) – Honours, Expected 2027
-- 🤖 **Interests:** Artificial Intelligence, Machine Learning, Deep Learning, Generative AI and Agentic AI
-- 📍 **Location:** Surat, Gujarat, India
-- 📧 **Email:** manavdabhi93@gmail.com
-- 📞 **Mobile:** 6352075885
-- LinkedIn: https://www.linkedin.com/in/manav-dabhi-96a988312/
----
-
-
-## 🛠️ Technical Skills
-
-**Programming Languages**
-
-Python · C · SQL · R · Java · JavaScript · HTML · CSS
-
-**Python Libraries & Frameworks**
-
-NumPy · Pandas · Matplotlib · Scikit-learn · TensorFlow · Keras · PyTorch · Flask · FastAPI · Streamlit · Gradio · SQLAlchemy
-
-**Artificial Intelligence & Machine Learning**
-
-Machine Learning · Artificial Neural Networks · Deep Learning · CNN · Generative AI · Large Language Models (LLMs) · Prompt Engineering · Retrieval-Augmented Generation (RAG) · Agentic AI
-
-**AI Frameworks & Tools**
-
-LangChain · CrewAI · AutoGen · Hugging Face · Ollama
-
-**Data Science & Analytics**
-
-Data Cleaning · Data Analysis · Data Visualization · Power BI · Tableau · MS Excel · MySQL · SQLite · FAISS · ChromaDB
-
-**Development Tools**
-
-Git · GitHub · VS Code · Google Colab · Linux · JSON · AJAX · jQuery · Laravel · Bootstrap
+</div>
 
 ---
 
-## 🚀 Featured Projects
+I build applications that connect AI models to something people can use: a sign-recognition desktop app, a legal-document research workspace, and tools that bring local AI into everyday workflows.
 
-### 1. Foster.ai – ASL Sign Language to Text and Speech Translator
+I'm a final-year **B.C.A. (Artificial Intelligence & Data Analytics) Honours** student, graduating in **2027**, based in **Surat, Gujarat, India**. My interests sit where machine learning, thoughtful interfaces and practical software engineering meet.
 
-An AI-powered application that recognizes American Sign Language (ASL) gestures and converts them into text and speech in real time.
+## Selected work
 
-**Key Highlights:**
-- Recognizes 28 ASL sign classes.
-- Trained a Convolutional Neural Network (CNN) using a dataset of 87,000 images.
-- Achieved 68% test accuracy.
-- Integrated the trained model into a Streamlit application.
-- Displays predicted text and generates spoken audio.
-- Achieves approximately 100–200 ms response time per prediction.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**Technologies:** Python, TensorFlow, Keras, NumPy, Streamlit
+### 🤟 [Foster.ai](https://github.com/manavdabhi/Foster.ai)
+**Computer vision for accessible communication**
 
-### 2. Mitakshara.ai – Legal Document Q&A and Statute Cross-Reference Assistant
+ASL alphabet images and short sign videos become text and spoken output. Two recognition pipelines, one application: a CNN for 29 alphabet/control classes and MediaPipe + LSTM for 20 words.
 
-A Generative AI-powered legal research assistant that uses Retrieval-Augmented Generation (RAG) to answer questions from legal documents and provide statute cross-references.
+`Python` `TensorFlow / Keras` `MediaPipe` `Flask` `SQLite`
 
-**Key Highlights:**
-- Implemented document-based question answering across 9 legal documents.
-- Applied embeddings and semantic search to retrieve relevant information.
-- Achieved 75% correct answers on a 26-question evaluation set.
-- Integrated LLM-based answer generation with semantic retrieval.
-- Used ChromaDB / FAISS for vector storage and retrieval.
-- Typical end-to-end response time of 1–2 minutes.
+[Explore the project →](https://github.com/manavdabhi/Foster.ai) · [Windows download](https://github.com/manavdabhi/Foster.ai/releases/tag/v2.1.0-windows)
 
-**Technologies:** Python, LangChain, Hugging Face, Ollama, ChromaDB, FAISS, Streamlit
+</td>
+<td width="50%" valign="top">
 
----
+### 📚 [Mikashara.ai](https://github.com/manavdabhi/Mikashara.ai)
+**Document research with sources you can inspect**
 
-## 🎯 Currently Interested In
+A Windows workspace for asking questions about legal PDFs, organizing cases and checking cited passages and page numbers. Local Ollama models power the research workflow.
 
-- Building practical Machine Learning and Deep Learning applications.
-- Exploring LLMs, RAG pipelines, and Agentic AI systems.
-- Developing AI-powered web applications using Python.
-- Improving problem-solving and software development skills.
-- Learning new AI technologies and contributing to meaningful projects.
+`Python` `RAG` `Ollama` `React` `Electron`
 
----
+[Explore the project →](https://github.com/manavdabhi/Mikashara.ai)
 
-## 🤝 Let's Connect
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-I'm always interested in connecting with developers, AI enthusiasts, and people working on interesting technology projects.
+### 🚌 [SuratGo](https://github.com/manavdabhi/SuratGo)
+**A clearer way to explore Surat's transit network**
 
-📧 **Email:** [manavdabhi93@gmail.com](mailto:manavdabhi93@gmail.com)
+Journey planning, routes, stops, fare information and an interactive transit map, with English, Gujarati and Hindi interfaces and tools for managing transit data.
 
----
+`C#` `.NET 8` `ASP.NET Core` `PostgreSQL` `JavaScript`
 
-⭐ *Thanks for visiting my GitHub profile! Feel free to explore my repositories and projects.*
+[Explore the project →](https://github.com/manavdabhi/SuratGo)
+
+</td>
+<td width="50%" valign="top">
+
+### ✨ [Ash](https://github.com/manavdabhi/Ash)
+**A small desktop companion with practical tools**
+
+A Windows desktop island bringing together focus sessions, reminders, clipboard tools, media controls and local-model questions through Ollama.
+
+`TypeScript` `React` `Windows desktop` `Ollama`
+
+[Explore the project →](https://github.com/manavdabhi/Ash)
+
+</td>
+</tr>
+</table>
+
+## My toolkit
+
+| Area | Technologies |
+| --- | --- |
+| **Machine learning & vision** | Python, NumPy, Pandas, scikit-learn, TensorFlow, Keras, PyTorch, OpenCV, MediaPipe |
+| **Generative AI** | LLMs, RAG, embeddings, LangChain, Hugging Face, Ollama, FAISS, ChromaDB |
+| **Applications & APIs** | Flask, FastAPI, Streamlit, React, JavaScript, TypeScript, C#, ASP.NET Core |
+| **Data & analytics** | SQL, PostgreSQL, SQLite, MySQL, Matplotlib, Power BI, Tableau |
+| **Development** | Git, GitHub, VS Code, Google Colab, Linux |
+
+## What I'm exploring
+
+- **Better RAG systems:** retrieval quality, grounded answers and useful source citations.
+- **Local AI applications:** connecting models to responsive desktop and web interfaces.
+- **Computer vision:** turning model inference into understandable user workflows.
+- **Agentic AI:** learning how tools, models and human oversight fit together.
+
+I enjoy the whole path from data and models to APIs, interfaces and an installable app. My repositories show what I'm building and what I'm learning along the way.
+
+## Let's build something useful
+
+Interested in AI applications, developer tools or a project with a practical problem to solve? Connect with me on **[LinkedIn](https://www.linkedin.com/in/manav-dabhi-96a988312/)** or email **[manavdabhi93@gmail.com](mailto:manavdabhi93@gmail.com)**.
+
+<div align="center">
+
+**Explore the code. Try an app. Share an idea.**
+
+</div>
