@@ -66,8 +66,6 @@ Journey planning, routes, stops, fare information and an interactive transit map
 ### ✨ [Ash](https://github.com/manavdabhi/Ash)
 **A small desktop companion with practical tools**
 
-<sub>Fork of [obvio-upasana/Ash](https://github.com/obvio-upasana/Ash).</sub>
-
 A Windows desktop island bringing together focus sessions, reminders, clipboard tools, media controls and local-model questions through Ollama.
 
 `TypeScript` `React` `Windows desktop` `Ollama`
