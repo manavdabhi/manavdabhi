@@ -52,8 +52,6 @@ A Windows workspace for asking questions about legal PDFs, organizing cases and 
 ### 🚌 [SuratGo](https://github.com/manavdabhi/SuratGo)
 **A clearer way to explore Surat's transit network**
 
-<sub>Fork of [zainshaikh4105-sketch/SuratGo](https://github.com/zainshaikh4105-sketch/SuratGo).</sub>
-
 Journey planning, routes, stops, fare information and an interactive transit map, with English, Gujarati and Hindi interfaces and tools for managing transit data.
 
 `C#` `.NET 8` `ASP.NET Core` `PostgreSQL` `JavaScript`
